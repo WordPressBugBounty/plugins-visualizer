@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/visualizer',
-        'pretty_version' => 'v4.0.12',
-        'version' => '4.0.12.0',
-        'reference' => '5a923c7349ea61b7df3629485e3f9977da7969fa',
+        'pretty_version' => 'v4.0.13',
+        'version' => '4.0.13.0',
+        'reference' => '0972ee205829d915035c409fcdb5db3cae54da36',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         'codeinwp/themeisle-sdk' => array(
-            'pretty_version' => '3.3.73',
-            'version' => '3.3.73.0',
-            'reference' => 'f242bafc4d216bcb1957d800bf9bde679514d137',
+            'pretty_version' => '3.3.76',
+            'version' => '3.3.76.0',
+            'reference' => 'b80276205690d54a1bd83ebe47bd3bde5921591e',
             'type' => 'library',
             'install_path' => __DIR__ . '/../codeinwp/themeisle-sdk',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'codeinwp/visualizer' => array(
-            'pretty_version' => 'v4.0.12',
-            'version' => '4.0.12.0',
-            'reference' => '5a923c7349ea61b7df3629485e3f9977da7969fa',
+            'pretty_version' => 'v4.0.13',
+            'version' => '4.0.13.0',
+            'reference' => '0972ee205829d915035c409fcdb5db3cae54da36',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
